@@ -1,0 +1,12 @@
+# Ignore everything by default
+*
+
+# Allow specific files
+!.gitignore
+!*.ipynb
+!*.pdf
+!requirements.txt
+!README.md
+
+# Ensure directories are traversable
+!*/
